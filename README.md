@@ -1,42 +1,24 @@
- <div align="center">
+<div align="center">
 
-<!-- MIDNIGHT NAVY HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,50:111C32,100:1E40AF&height=220&section=header&text=TEGUH%20SUGIARTO&fontSize=44&fontColor=EFF6FF&fontAlignY=38&desc=FULLSTACK%20DEVELOPER%20%7C%20IT%20PROFESSIONAL&descAlignY=59&descSize=14&animation=fadeIn" width="100%" />
+# 👋 Hello, I'm Teguh Sugiarto!
 
-<a href="https://anteikudevs.github.io/portfolio">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1200&color=93C5FD&center=true&vCenter=true&width=650&lines=Building+Digital+Experiences;Engineering+Scalable+Web+Applications;Turning+Ideas+Into+Meaningful+Solutions" alt="Typing SVG" />
-</a>
+### Fullstack Developer & IT Professional
 
-<br/>
+*Designing and building modern, scalable, and impactful digital solutions.*
 
-<a href="https://anteikudevs.github.io/portfolio">
-  <img src="https://img.shields.io/badge/PORTFOLIO-111C32?style=flat-square&logo=googlechrome&logoColor=93C5FD" alt="Portfolio" />
-</a>
-<a href="https://linkedin.com/in/teguhdevs">
-  <img src="https://img.shields.io/badge/LINKEDIN-111C32?style=flat-square&logo=linkedin&logoColor=93C5FD" alt="LinkedIn" />
-</a>
-<a href="mailto:teguhsugiarto.webdev@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-111C32?style=flat-square&logo=gmail&logoColor=BFDBFE" alt="Email" />
-</a>
-<a href="https://instagram.com/teguhdevs">
-  <img src="https://img.shields.io/badge/INSTAGRAM-111C32?style=flat-square&logo=instagram&logoColor=BFDBFE" alt="Instagram" />
-</a>
+📍 IT Staff @ **ITB Widya Gama Lumajang**
+
+[![Fullstack](https://img.shields.io/badge/Fullstack-Web%20Development-0EA5E9?style=for-the-badge)](#)
+[![Experience](https://img.shields.io/badge/Experience-6%2B%20Years-10B981?style=for-the-badge)](#)
+[![Status](https://img.shields.io/badge/Status-Open%20to%20Collaborate-F59E0B?style=for-the-badge)](#)
 
 </div>
 
 ---
 
-### 👨‍💻 ABOUT ME
+## 🧭 About Me
 
-<table>
-<tr>
-<td width="65%" valign="center">
-
-#### Hello, I'm Teguh Sugiarto!
-
-I'm a Fullstack Developer and IT Professional passionate about designing and building modern, scalable, and impactful digital solutions.
-
-Currently working as an **IT Staff at ITB Widya Gama Lumajang**, combining software engineering expertise with technology management and development.
+Saya adalah seorang profesional IT dengan pengalaman lebih dari **6 tahun** di bidang pengembangan perangkat lunak, dengan keahlian khusus sebagai **Fullstack Web Developer**. Saat ini saya berperan sebagai **IT Staff** di ITB Widya Gama Lumajang, menggabungkan keahlian software engineering dengan technology management.
 
 - 💼 **Experience:** 6+ years in software development
 - 🚀 **Specialization:** Fullstack Web Development
@@ -44,137 +26,196 @@ Currently working as an **IT Staff at ITB Widya Gama Lumajang**, combining softw
 - 🧩 **Focus:** Scalable Architecture & Clean Code
 - 🌱 **Mindset:** Continuous Learning & Improvement
 
-</td>
-<td width="35%" align="center">
+---
 
-<img src="https://avatars.githubusercontent.com/u/46734111?v=4&size=200" width="150" alt="Teguh Sugiarto" />
+## 📊 GitHub Statistics
 
-**TEGUH SUGIARTO**
+<div align="center">
 
-<sub>Developer · Problem Solver · Tech Enthusiast</sub>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=AnteikuDevs&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnteikuDevs&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 
-</td>
-</tr>
-</table>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=AnteikuDevs&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+
+</div>
+
+
 
 ---
 
-### 📊 GITHUB ACTIVITY
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<sub>DEVELOPMENT JOURNEY · CONTRIBUTIONS · CONSISTENCY</sub>
-
-<br/><br/>
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AnteikuDevs&theme=github_dark" alt="GitHub Profile Summary" />
-
-</div>
-
-#### 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AnteikuDevs&bg_color=080D18&color=BFDBFE&line=60A5FA&point=BFDBFE&area=true&area_color=1E3A8A&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Contribution Graph" />
-
-</div>
-
-#### 🔥 GitHub Statistics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AnteikuDevs&show_icons=true&hide_border=true&bg_color=080D18&title_color=93C5FD&icon_color=60A5FA&text_color=CBD5E1&include_all_commits=true&count_private=true" alt="GitHub Statistics" />
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=AnteikuDevs&theme=transparent&hide_border=true&background=080D18&ring=60A5FA&fire=93C5FD&currStreakLabel=93C5FD&sideLabels=BFDBFE&currStreakNum=EFF6FF&sideNums=EFF6FF&dates=64748B" alt="GitHub Streak" />
-
-</div>
-
-#### 💻 Most Used Languages
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnteikuDevs&layout=compact&hide_border=true&bg_color=080D18&title_color=93C5FD&text_color=CBD5E1&langs_count=8" alt="Top Languages" />
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
 ---
 
-### 🛠️ TECHNOLOGY STACK
+## 💼 Professional Experience
 
-<div align="center">
-
-<sub>TOOLS & TECHNOLOGIES I WORK WITH</sub>
-
-<br/><br/>
-
-#### 🎨 Frontend & UI Engineering
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap&theme=dark" alt="Frontend Technologies" />
-
-<br/>
-
-#### ⚙️ Backend, Runtime & Databases
-
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,mysql,postgres&theme=dark" alt="Backend Technologies" />
-
-</div>
-
----
-
-### 💼 PROFESSIONAL EXPERIENCE
-
-| Position | Organization | Period |
-|:---|:---|:---|
-| **IT Staff** | ITB Widya Gama Lumajang | 2025 — Present |
-| Fullstack Web Developer | CV. Nusantara Tama | 2023 — 2024 |
-| Fullstack Web Developer | PT. Mascitra Teknologi Informasi | 2020 — 2023 |
-| Freelance Web Developer | Independent | 2020 — 2025 *(Currently on hold)* |
+```
+  ●  2024 — Present
+  │  IT Staff
+  │  ITB Widya Gama Lumajang
+  │
+  ●  2023 — 2024
+  │  Fullstack Web Developer
+  │  CV. Nusantara Tama
+  │
+  ●  2020 — 2023
+  │  Fullstack Web Developer
+  │  PT. Mascitra Teknologi Informasi
+  │
+  ●  2020 — 2026 (Currently on hold)
+     Freelance Web Developer
+     Independent
+```
 
 ---
 
-### 🎓 EDUCATION
+## 🎓 Education
 
-| Degree | Institution | Period |
-|:---|:---|:---|
-| **S1 Informatika** | ITB Widya Gama Lumajang | 2024 — Present |
-| Rekayasa Perangkat Lunak (RPL) | SMK Negeri 1 Lumajang | 2017 — 2020 |
+```
+  ●  2024 — Present
+  │  S1 Informatika
+  │  ITB Widya Gama Lumajang
+  │
+  ●  2017 — 2020
+     Rekayasa Perangkat Lunak (RPL)
+     SMK Negeri 1 Lumajang
+```
 
 ---
 
-### 🧬 ENGINEERING STANDARDS
+## 🚀 Projects
 
-Consistency is the foundation of a maintainable and reliable codebase.
+Saya telah mengerjakan dan mengembangkan berbagai aplikasi, mulai dari sistem internal instansi hingga platform e-commerce.
 
-My development workflow follows structured Git commit conventions:
+<details>
+<summary><b>🏢 Office Project Team</b></summary>
+
+| Project | Deskripsi |
+|---|---|
+| SIPro | Sistem Informasi Pemrograman |
+| MTA Indonesia | Sistem Informasi Perusahaan Pupuk |
+| E-Office | Sistem Naskah Dinas Elektronik |
+| E-Kelurahan | Sistem Informasi |
+| JPMall / JPStore | Marketplace |
+| SIPlah Temprina | Marketplace |
+| RumahArisan | Sistem Arisan |
+| SIPlah Datascripmall | Marketplace |
+| SIDIA | Sistem Informasi Persediaan |
+| SIMBMD | Sistem Informasi Manajemen Barang |
+| SIMPEG | Sistem Informasi Kepegawaian |
+| CIT Event | Sistem Informasi Seminar |
+| Antrian UNEJ | Sistem Antrian |
+| Bincigar | Sistem Informasi |
+| SMesta | Sistem Informasi |
+
+</details>
+
+<details>
+<summary><b>💡 Freelance Project</b></summary>
+
+| Project | Deskripsi |
+|---|---|
+| IndonesiaLegal | Website Hukum |
+| Neracaruang | Portal Berita |
+| iaifi-ips | Company Profile |
+| eltahez | Company Profile |
+| WBS Pelindo | Whistleblowing System |
+| WhatsApp ChatBOT | Chatbot Otomatisasi |
+
+</details>
+
+<details>
+<summary><b>📱 WIGA Mobile System (ITB Widya Gama Lumajang)</b></summary>
+
+| Project | Deskripsi |
+|---|---|
+| SIMkeu | Sistem Informasi Keuangan |
+| SIAKAD | Sistem Informasi Akademik |
+| SSO | Single Sign-On |
+| Digital Signature | Tanda Tangan Digital |
+| SIMPEG | Sistem Informasi Kepegawaian |
+| SIMAK | Sistem Informasi Manajemen Akreditasi |
+
+</details>
+
+<details>
+<summary><b>🤝 External Client Project</b></summary>
+
+| Project | Deskripsi |
+|---|---|
+| Web Chat | Chat Online |
+| OpenStore | Ecommerce |
+| Web Booking Salon | Sistem Booking |
+| Web Booking Treatment | Sistem Booking |
+| Minigolf.io | Manajemen Pemain (Vue.js) |
+| E-Learning | Sistem Pembelajaran Elektronik |
+| Search App | Sistem Pencarian Produk (React.js) |
+| Restaurant | Kasir |
+| IPulsaku | Sistem Gift |
+| Kasir Bengkel | Kasir |
+| GIS | Sistem Informasi Geografis |
+| SIStok | Kasir |
+| E-Laundry | Kasir & Booking |
+| Klinik PROMEDIS | Klinik |
+| Web BPOM | Sistem Informasi |
+| Posyandu | Sistem Informasi & Registrasi |
+| Survei Perusahaan | Sistem Survei |
+| Text to Image | Generator (PureJS) |
+| Web Profile | Vue.js |
+| Delivery App | Sistem Pengiriman |
+| Sistem Cuti | Sistem Cuti |
+| Rental Mobil | Ecommerce |
+| Motorlistrikin.com | Ecommerce |
+| SIPapring.com | Sistem Informasi & Learning |
+| Serama | Ecommerce |
+| Kopma Aciko | Ecommerce |
+| Toko Beras | Ecommerce |
+| Battery Swapping Monitoring | Firebase |
+| Open Library | Slicing |
+| Livinnamon | Sistem Informasi |
+
+</details>
+
+---
+
+## 🧱 Engineering Standards
+
+> *Consistency is the foundation of a maintainable and reliable codebase.*
+
+Workflow pengembangan saya mengikuti **Git commit convention** yang terstruktur:
 
 | Prefix | Scope | Example |
-|:---|:---|:---|
-| `🚀 feat` | New features | `feat: add authentication module` |
-| `🐛 fix` | Bug fixes | `fix: resolve mobile viewport overflow` |
-| `⚡ perf` | Performance optimization | `perf: implement lazy loading` |
-| `🎨 style` | UI improvements & formatting | `style: refine dashboard layout` |
-| `📝 docs` | Technical documentation | `docs: update API integration guide` |
+|---|---|---|
+| 🚀 `feat` | New features | `feat: add authentication module` |
+| 🐛 `fix` | Bug fixes | `fix: resolve mobile viewport overflow` |
+| ⚡ `perf` | Performance optimization | `perf: implement lazy loading` |
+| 🎨 `style` | UI improvements & formatting | `style: refine dashboard layout` |
+| 📝 `docs` | Technical documentation | `docs: update API integration guide` |
 
 ---
 
+## 📫 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/id/teguhdevs)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:teguhsugiarto.webdev@gmail.com)
+[![Website](https://img.shields.io/badge/Website-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://masteguh.biz.id)
+
 <div align="center">
 
-### 🤝 LET'S BUILD SOMETHING MEANINGFUL.
-
-*Transforming ideas into digital reality, one commit at a time.*
-
-<br/>
-
-<a href="https://anteikudevs.github.io/portfolio">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-1E3A5F?style=for-the-badge&logo=googlechrome&logoColor=EFF6FF" alt="Explore Portfolio" />
-</a>
-
-<br/><br/>
-
-<sub>✨ DESIGNED WITH PURPOSE · BUILT WITH PASSION</sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E40AF,50:111C32,100:080D18&height=110&section=footer" width="100%" />
+⭐ *Thanks for visiting my profile!* ⭐
 
 </div>
