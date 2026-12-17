@@ -89,7 +89,7 @@ Saya adalah seorang profesional IT dengan pengalaman lebih dari **6 tahun** di b
 ## 💼 Professional Experience
 
 ```
-  ●  2025 — Present
+  ●  2024 — Present
   │  IT Staff
   │  ITB Widya Gama Lumajang
   │
@@ -101,7 +101,7 @@ Saya adalah seorang profesional IT dengan pengalaman lebih dari **6 tahun** di b
   │  Fullstack Web Developer
   │  PT. Mascitra Teknologi Informasi
   │
-  ●  2020 — 2025 (Currently on hold)
+  ●  2020 — 2026 (Currently on hold)
      Freelance Web Developer
      Independent
 ```
